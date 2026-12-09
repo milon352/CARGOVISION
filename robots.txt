@@ -1,4 +1,7 @@
-User-agent: *
-Allow: /
+user-agent: *
+disallow: /downloads/
+
+user-agent: magicsearchbot
+disallow: /uploads/
 
 Sitemap: https://milon352.github.io/CARGOVISION/sitemap.xml
