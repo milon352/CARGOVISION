@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://milon352.github.io/CARGOVISION/sitemap.xml
